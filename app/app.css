@@ -15,6 +15,12 @@ h1,h2{font-family:Frank,serif;font-weight:600;line-height:1.25;margin:0}h1{font-
 .course img{flex:none;border-radius:13px}
 .course b{display:block;font-size:1.15rem;font-weight:600;line-height:1.3;text-wrap:balance}
 .course small{color:var(--act);font-size:.9rem;font-weight:600}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.card .course{flex:1;border:0;background:none}
+.course small{display:block}.course small.exam{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0 16px 14px}
+.chip{display:inline-flex;align-items:center;min-height:44px;padding:4px 14px;border:1px solid var(--line);border-radius:22px;color:var(--act);font-weight:600;font-size:.95rem;text-decoration:none}
+#backup{margin-top:36px}#backup h2{font-size:1.25rem}#backup .mute{margin:6px 0 0}#backup .btn{margin-top:12px}
 .last{border-color:var(--act);box-shadow:0 0 0 1px var(--act)}
 .btn{display:inline-flex;align-items:center;margin-inline-end:8px;text-decoration:none;min-height:46px;margin-top:20px;padding:8px 18px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
 .mute{color:var(--mute);margin-top:20px}

@@ -1,7 +1,7 @@
 [
-  {"id": "harmonic-practice", "name": "אנליזה הרמונית"},
-  {"id": "quantum-practice", "name": "פיזיקה קוונטית ומצב מוצק"},
-  {"id": "probability-practice", "name": "מבוא להסתברות וסטטיסטיקה"},
-  {"id": "circuits-practice", "name": "מעגלים ומערכות ליניאריות"},
-  {"id": "complex-practice", "name": "פונקציות מרוכבות"}
+  {"id": "harmonic-practice", "name": "אנליזה הרמונית", "store": "harmonic.", "db": "harmonic"},
+  {"id": "quantum-practice", "name": "פיזיקה קוונטית ומצב מוצק", "store": "course.quantum-2830.", "db": "course.quantum-2830.pack"},
+  {"id": "probability-practice", "name": "מבוא להסתברות וסטטיסטיקה", "store": "course.probability.", "db": "course.probability.pack"},
+  {"id": "circuits-practice", "name": "מעגלים ומערכות ליניאריות", "store": "course.circuits.", "db": "course.circuits.pack"},
+  {"id": "complex-practice", "name": "פונקציות מרוכבות", "store": "course.complex.", "db": "course.complex.pack"}
 ]

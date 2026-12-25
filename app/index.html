@@ -20,9 +20,18 @@
   <h1>קורסילי</h1>
   <nav id="list" aria-label="קורסים"></nav>
   <p id="msg" role="status"></p>
+  <p id="dates" class="mute" hidden>תאריך בחינה שנקבע בהגדרות של קורס מוצג כאן, והקורס הקרוב ביותר עולה לראש.</p>
   <a id="load" class="btn" href="load.html">טעינת השאלות לכל הקורסים</a>
   <button id="install" class="btn" hidden>התקנה במסך הבית</button>
   <p id="ios" class="mute" hidden>להתקנה: כפתור השיתוף ואז ״הוספה למסך הבית״.</p>
+  <section id="backup" hidden>
+    <h2>גיבוי לכל הקורסים</h2>
+    <p class="mute">ההתקדמות, בנק הטעויות ותאריכי הבחינה בקובץ אחד, להעברה בין הטלפון לטאבלט. ייבוא ממזג ולא מוחק.</p>
+    <button id="export" class="btn">ייצוא</button>
+    <button id="import" class="btn">ייבוא</button>
+    <input id="file" type="file" accept="application/json,.json" hidden>
+    <p id="backmsg" role="status"></p>
+  </section>
   <noscript>האפליקציה דורשת JavaScript.</noscript>
 </main>
 </body>
