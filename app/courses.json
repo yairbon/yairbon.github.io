@@ -1,0 +1,7 @@
+[
+  {"id": "harmonic-practice", "name": "אנליזה הרמונית"},
+  {"id": "quantum-practice", "name": "פיזיקה קוונטית ומצב מוצק"},
+  {"id": "probability-practice", "name": "מבוא להסתברות וסטטיסטיקה"},
+  {"id": "circuits-practice", "name": "מעגלים ומערכות ליניאריות"},
+  {"id": "complex-practice", "name": "פונקציות מרוכבות"}
+]
