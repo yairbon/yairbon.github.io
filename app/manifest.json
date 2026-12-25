@@ -1,6 +1,6 @@
 {
-  "name": "הקורסים שלי",
-  "short_name": "הקורסים",
+  "name": "קורסילי",
+  "short_name": "קורסילי",
   "description": "מסך אחד לכל אפליקציות התרגול.",
   "lang": "he", "dir": "rtl",
   "id": "/app/", "start_url": "/app/", "scope": "/",
