@@ -19,13 +19,20 @@ async function load(c,key){
     return 'לא נטען. נסו שוב';
   }catch{return 'לא נטען. נסו שוב'}finally{f.remove()}
 }
-$('#go').onclick=async()=>{
-  const m=find($('#text').value);
+async function run(m){
   if(!m.size){$('#msg').textContent='לא נמצא כאן קישור אישי. קישור כזה מכיל open.html# ואחריו רצף תווים.';return}
   $('#go').disabled=true;$('#msg').textContent='טוען. נשארים במסך הזה עד הסוף.';
   for(const id of m.keys())rows.get(id).textContent='ממתין';
   let ok=0;for(const [id,key] of m){rows.get(id).textContent='טוען';const r=await load(all.find(c=>c.id===id),key);rows.get(id).textContent=r;if(/נטענו \d/.test(r))ok++}
   $('#msg').textContent=ok===m.size?(ok===all.length?'השאלות נטענו בכל הקורסים.':`נטענו ${ok} מתוך ${all.length} קורסים. את השאר אפשר להוסיף כאן.`):`נטענו ${ok} מתוך ${m.size} קישורים.`;
   if(ok===m.size)$('#text').value='';$('#go').disabled=false;
-};
+}
+$('#go').onclick=()=>run(find($('#text').value));
+/** One personal link for everything: load.html#<course>=<key>&<course>=<key>. The keys leave the address bar and the history at once. */
+function fromLink(){
+  const m=new Map([...new URLSearchParams(location.hash.slice(1))].filter(([id,key])=>all.some(c=>c.id===id)&&/^[\w-]+$/.test(key)));
+  if(!location.hash)return;
+  history.replaceState(null,'',location.pathname);if(!$('#go').disabled)run(m);
+}
+addEventListener('hashchange',fromLink);fromLink();
 offline();
