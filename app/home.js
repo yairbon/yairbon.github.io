@@ -1,4 +1,5 @@
 import {courses,icon,last,offline} from './hub.js';
+import {loaded} from './loaded.js';
 const $=s=>document.querySelector(s);
 function card(c,isLast){
   const a=document.createElement('a'),i=new Image(56,56),t=document.createElement('span'),n=document.createElement('b');
@@ -8,7 +9,8 @@ function card(c,isLast){
   a.append(i,t);return a;
 }
 async function draw(){
-  try{const all=await courses(),id=last();$('#list').replaceChildren(...all.map(c=>card(c,c.id===id)));$('#msg').textContent=''}
+  try{const all=await courses(),id=last();$('#list').replaceChildren(...all.map(c=>card(c,c.id===id)));$('#msg').textContent='';
+    const done=loaded();$('#load').classList.toggle('main',!all.every(c=>done.includes(c.id)))}
   catch{$('#msg').textContent='רשימת הקורסים לא נטענה. בדקו את החיבור לרשת ופתחו שוב.'}
 }
 draw();

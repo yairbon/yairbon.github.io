@@ -1,0 +1,5 @@
+.btn.main{background:var(--act);border-color:var(--act);color:var(--bg)}.btn:disabled{opacity:.5}
+.back{display:inline-flex;min-height:44px;align-items:center;color:var(--act);font-weight:600;text-decoration:none}
+textarea{display:block;width:100%;min-height:150px;margin-top:8px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-size:1rem}
+#state{list-style:none;margin:20px 0 0;padding:0}#state li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}#state li span:last-child{color:var(--mute);text-align:end}
+.work{position:fixed;inset:0;opacity:0;pointer-events:none;z-index:-1}

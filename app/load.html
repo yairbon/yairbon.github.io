@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>טעינת השאלות</title>
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#e9eeee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161f1f" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="הקורסים">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="load.css">
+<script type="module" src="load.js"></script>
+</head>
+<body>
+<main>
+  <a class="back" href="./">חזרה לכל הקורסים</a>
+  <h1>טעינת השאלות</h1>
+  <p>מדביקים כאן את הקישורים האישיים, את כולם יחד או חלק מהם. אפשר להדביק גם הודעה שלמה שמכילה אותם.</p>
+  <label for="text"><b>הקישורים האישיים</b></label>
+  <textarea id="text" dir="auto" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+  <button id="go" class="btn main">טעינה</button>
+  <p id="msg" role="status"></p>
+  <ul id="state"></ul>
+  <p class="mute">טוענים פעם אחת בכל מכשיר. הקישורים נשארים במכשיר, וההתקדמות לא נמחקת.</p>
+</main>
+</body>
+</html>
