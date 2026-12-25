@@ -1,6 +1,6 @@
 // The scope is /app/ and not the root on purpose: a worker at the root would control the course pages until
 // their own worker takes over, and that switch makes them reload, which can interrupt loading the questions.
-const CACHE='hub-1';
+const CACHE='hub-2';
 const FILES=['./','course.html','app.css','hub.js','home.js','course.js','courses.json','manifest.json','icons/icon.svg','icons/icon-180.png','icons/icon-192.png',
   'fonts/assistant-hebrew-wght-normal.woff2','fonts/assistant-latin-wght-normal.woff2','fonts/frank-ruhl-libre-hebrew-wght-normal.woff2'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));

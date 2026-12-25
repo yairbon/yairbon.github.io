@@ -3,7 +3,7 @@ const $=s=>document.querySelector(s);
 function card(c,isLast){
   const a=document.createElement('a'),i=new Image(56,56),t=document.createElement('span'),n=document.createElement('b');
   a.className='course';a.href='course.html?c='+encodeURIComponent(c.id);
-  i.src=icon(c);i.alt='';n.textContent=c.name;t.append(n);
+  i.onerror=()=>{i.onerror=null;i.src='icons/icon.svg'};i.src=icon(c);i.alt='';n.textContent=c.name;t.append(n);
   if(isLast){a.classList.add('last');const s=document.createElement('small');s.textContent='הקורס האחרון שפתחת';t.append(s)}
   a.append(i,t);return a;
 }

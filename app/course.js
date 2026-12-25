@@ -11,8 +11,8 @@ function open(c){
   const f=document.createElement('iframe');f.title=c.name;
   f.onload=()=>{
     let doc;try{doc=f.contentDocument}catch{}
-    // A page that did not load is the browser's own error page, which cannot be read.
-    const ok=!!doc?.body&&f.contentWindow.location.pathname.startsWith(url(c));
+    // Without a connection this is the browser's own error page, which cannot be read; a course that is not published answers with 404.
+    const ok=!!doc?.body&&!(f.contentWindow.performance.getEntriesByType('navigation')[0]?.responseStatus>=400);
     f.hidden=!ok;$('#fail').hidden=ok;if(!ok)return;
     dress(doc);
     new MutationObserver(()=>dress(doc)).observe(doc.documentElement,{attributes:true,attributeFilter:['data-theme']});
